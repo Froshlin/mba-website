@@ -38,7 +38,7 @@ export default function PartnersPage() {
                 <Reveal delay={(index % 3) * 100} className="h-full">
                   <div className="group relative h-full overflow-hidden rounded-sm border border-navy-100 bg-white p-8 transition-all duration-300 hover:-translate-y-1.5 hover:border-transparent hover:shadow-[0_30px_60px_-30px_rgba(2,22,65,0.45)]">
                     {/* Navy fill that rises from the bottom on hover */}
-                    <span className="absolute inset-0 -z-0 translate-y-full bg-navy-900 transition-transform duration-500 ease-out group-hover:translate-y-0" />
+                    <span className="absolute inset-0 z-0 translate-y-full bg-navy-900 transition-transform duration-500 ease-out group-hover:translate-y-0" />
                     <div className="relative">
                       <span className="grid size-14 place-items-center rounded-full bg-brand-red/10 text-brand-red transition-colors duration-300 group-hover:bg-brand-red group-hover:text-white">
                         <Icon name={type.icon} className="size-7" />
