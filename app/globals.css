@@ -1,26 +1,216 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  --color-navy-950: #010e2b;
+  --color-navy-900: #021641; /* logo navy */
+  --color-navy-800: #0b2557;
+  --color-navy-700: #1b3a73;
+  --color-navy-100: #e6eaf2;
+  --color-navy-50: #f3f5f9;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-brand-red: #b0010b; /* logo red */
+  --color-brand-red-dark: #8c0008;
+  --color-brand-red-light: #d4111d;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  --font-sans: var(--font-body);
+  --font-display: var(--font-heading);
+
+  /* Animations. Each one becomes a class, e.g. `animate-spin-slow` */
+  --animate-spin-slow: spin-slow 18s linear infinite;
+  --animate-ken-burns: ken-burns 24s ease-out both;
+  --animate-rise: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-pulse-ring: pulse-ring 2.4s cubic-bezier(0.2, 0.7, 0.2, 1) infinite;
+  --animate-scroll-dot: scroll-dot 1.8s ease-in-out infinite;
+  --animate-dropdown: dropdown 0.22s ease-out both;
+
+  @keyframes spin-slow {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  /* Slow zoom on hero / banner photos */
+  @keyframes ken-burns {
+    from {
+      transform: scale(1.15);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+  /* Text sliding up into place when the page loads */
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(28px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  /* Endless sideways scroll. The content is duplicated, so -50% loops perfectly */
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  /* A ring that grows and fades, used around circles */
+  @keyframes pulse-ring {
+    from {
+      transform: scale(1);
+      opacity: 0.6;
+    }
+    to {
+      transform: scale(1.7);
+      opacity: 0;
+    }
+  }
+  @keyframes scroll-dot {
+    0% {
+      transform: translateY(0);
+      opacity: 0;
+    }
+    30% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(14px);
+      opacity: 0;
+    }
+  }
+  @keyframes dropdown {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
   }
 }
 
+html {
+  scroll-behavior: smooth;
+  /* Stops anchor links from hiding section titles under the sticky header */
+  scroll-padding-top: 7rem;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply bg-white font-sans text-navy-900 antialiased;
+}
+
+/* Everything you can click shows the hand cursor */
+a,
+button,
+summary,
+select,
+label[for],
+[role="button"],
+[role="option"],
+[role="tab"] {
+  cursor: pointer;
+}
+button:disabled,
+[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+::selection {
+  @apply bg-brand-red text-white;
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10;
+  }
+
+  /* The small red label above each section title, e.g. "— Who we are" */
+  .eyebrow {
+    @apply inline-flex items-center gap-3 text-xs font-semibold tracking-[0.18em] text-brand-red uppercase;
+  }
+  .eyebrow::before {
+    content: "";
+    @apply h-px w-8 bg-current;
+  }
+
+  .section-title {
+    @apply font-display text-3xl leading-[1.1] font-bold tracking-tight text-balance sm:text-4xl lg:text-[2.75rem];
+  }
+
+  /* Buttons: always combine the base class with a colour, e.g. "btn btn-primary" */
+  .btn {
+    @apply relative isolate inline-flex items-center justify-center gap-2 overflow-hidden rounded-sm px-6 whitespace-nowrap py-3.5 text-sm font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2;
+  }
+  /* A light sweep across the button on hover */
+  .btn::after {
+    content: "";
+    @apply absolute inset-y-0 -left-full -z-10 w-1/2 skew-x-[-20deg] bg-white/20 transition-[left] duration-500 ease-out;
+  }
+  .btn:hover::after {
+    left: 130%;
+  }
+  .btn svg {
+    @apply transition-transform duration-200;
+  }
+  .btn:hover svg {
+    transform: translateX(3px);
+  }
+
+  .btn-primary {
+    @apply bg-brand-red text-white hover:bg-brand-red-dark focus-visible:outline-brand-red;
+  }
+  .btn-outline-light {
+    @apply border border-white/30 text-white hover:border-white hover:bg-white hover:text-navy-900 focus-visible:outline-white;
+  }
+  .btn-outline-dark {
+    @apply border border-navy-900/15 text-navy-900 hover:border-navy-900 hover:bg-navy-900 hover:text-white focus-visible:outline-navy-900;
+  }
+  .btn-navy {
+    @apply bg-navy-900 text-white hover:bg-navy-800 focus-visible:outline-navy-900;
+  }
+  .btn-white {
+    @apply bg-white text-navy-900 hover:bg-navy-50 focus-visible:outline-white;
+  }
+
+  /* Text link with a red line that slides in on hover */
+  .link-underline {
+    @apply relative inline-flex items-center gap-2 font-semibold after:absolute after:-bottom-1 after:left-0 after:h-0.5 after:w-0 after:bg-brand-red after:transition-all after:duration-300 hover:after:w-full;
+  }
+}
+
+/*
+  Scroll reveal animation (see components/Reveal.tsx).
+  Elements start slightly lower and transparent, then slide in
+  when the `is-visible` class is added.
+*/
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Respect visitors who turn animations off in their device settings */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
 }
