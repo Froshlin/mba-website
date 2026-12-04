@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { hsePoints, qualityPoints } from "@/data/site";
+import hseQuality from "@/content/hse-quality.json";
 import { Icon, type IconName } from "./icons";
 import Reveal from "./Reveal";
 
 /*
   HSE & Quality: two side-by-side cards, one for each commitment.
   Used on the home page, the About page and the HSE & Quality page.
-  The points themselves live in data/site.ts (hsePoints, qualityPoints).
+  All words come from content/hse-quality.json (section, hse, quality).
 */
 export default function HseQuality({ showLink = true }: { showLink?: boolean }) {
   return (
@@ -14,12 +14,12 @@ export default function HseQuality({ showLink = true }: { showLink?: boolean }) 
       <div className="container-page">
         <Reveal className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
-            <span className="eyebrow">HSE &amp; Quality</span>
-            <h2 className="section-title mt-5">Safe work and the right standard, every time.</h2>
+            <span className="eyebrow">{hseQuality.section.eyebrow}</span>
+            <h2 className="section-title mt-5">{hseQuality.section.title}</h2>
           </div>
           {showLink && (
             <Link href="/hse-quality" className="link-underline self-start text-navy-900 lg:self-auto">
-              Our HSE &amp; Quality commitment
+              {hseQuality.section.linkLabel}
               <Icon name="arrowRight" className="size-4 text-brand-red" />
             </Link>
           )}
@@ -30,17 +30,17 @@ export default function HseQuality({ showLink = true }: { showLink?: boolean }) 
             <CommitmentCard
               dark
               icon="shield"
-              title="Health, Safety & Environment"
-              intro="Everyone who works with us should go home safe, and the places we work in should be left as we found them or better."
-              points={hsePoints}
+              title={hseQuality.hse.title}
+              intro={hseQuality.hse.intro}
+              points={hseQuality.hse.points}
             />
           </Reveal>
           <Reveal delay={120} className="h-full">
             <CommitmentCard
               icon="badge"
-              title="Quality"
-              intro="What we deliver should match what was agreed: the right specification, checked before it reaches you."
-              points={qualityPoints}
+              title={hseQuality.quality.title}
+              intro={hseQuality.quality.intro}
+              points={hseQuality.quality.points}
             />
           </Reveal>
         </div>

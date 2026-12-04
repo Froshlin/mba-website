@@ -1,12 +1,14 @@
 import Link from "next/link";
-import { company } from "@/data/site";
+import cta from "@/content/call-to-action.json";
+import { company } from "@/lib/content";
 import { Icon } from "./icons";
 import Reveal from "./Reveal";
 
-// Red "let's talk" band used near the bottom of most pages
+// Red "let's talk" band near the bottom of most pages.
+// Default words: content/call-to-action.json. A page can pass its own title and text.
 export default function CtaBand({
-  title = "Have a requirement? Let’s talk about it.",
-  text = "Send us the details and we will come back with clear next steps, a proposal or a quotation.",
+  title = cta.title,
+  text = cta.text,
 }: {
   title?: string;
   text?: string;
@@ -26,8 +28,8 @@ export default function CtaBand({
             </div>
 
             <div className="mt-8 flex shrink-0 flex-col gap-3 sm:flex-row lg:mt-0">
-              <Link href="/contact" className="btn btn-white">
-                Get a Quote
+              <Link href={cta.buttonHref} className="btn btn-white">
+                {cta.buttonLabel}
                 <Icon name="arrowRight" className="size-4" />
               </Link>
               <a href={company.phoneLink} className="btn btn-outline-light">

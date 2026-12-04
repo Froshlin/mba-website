@@ -1,0 +1,68 @@
+{
+  "_comment": "ABOUT. Three parts: (1) 'homeSection' = the 'Who we are' section, shown on the Home page AND the About page; (2) 'aboutPage' = things only on the About page; (3) 'companyInfo' = the 'Corporate information' section on the About page.",
+
+  "homeSection": {
+    "_comment": "'highlight' must be words that appear exactly in 'title'. Those words are shown in red.",
+    "eyebrow": "Who we are",
+    "title": "A diversified Nigerian business built on responsive service and coordinated delivery.",
+    "highlight": "responsive service",
+    "text": "M.B.A. Concept Limited provides business support across engineering and construction, global procurement and supply, installation and maintenance, petroleum products and haulage, marine services, and HSE, branding and fashion. One point of contact for requirements that would usually take several suppliers.",
+    "linkLabel": "More about us",
+
+    "_comment_approach": "The four numbered boxes. The numbers 01, 02... are added automatically.",
+    "approachHeading": "Our approach",
+    "approach": [
+      "Understand the brief",
+      "Clarify the scope",
+      "Coordinate suitable resources",
+      "Communicate clearly through delivery"
+    ],
+
+    "_comment_facts": "The row of four facts at the bottom of the section. Keep the RC number and year in step with company.json.",
+    "facts": [
+      { "label": "Headquarters", "value": "Mushin, Lagos" },
+      { "label": "Incorporated", "value": "2025" },
+      { "label": "RC Number", "value": "8860589" },
+      { "label": "Sectors served", "value": "8 industries" }
+    ]
+  },
+
+  "aboutPage": {
+    "_comment": "seoTitle/seoDescription = how the About page shows on Google and in the browser tab. 'banner' = the photo heading at the top of the page. 'quote' = the large quote over a dark photo.",
+    "seoTitle": "About Us",
+    "seoDescription": "Who M.B.A. Concept Limited is, how we work, and our corporate registration details.",
+    "banner": {
+      "eyebrow": "About us",
+      "title": "A diversified Nigerian business focused on coordinated delivery.",
+      "text": "Engineering and construction, procurement and supply, installation and maintenance, petroleum products and haulage, marine services, and HSE, branding and fashion under one roof.",
+      "image": "/images/stock/refinery-dusk.jpg"
+    },
+    "quote": {
+      "eyebrow": "Our approach",
+      "text": "“Understand the brief, clarify the scope, coordinate suitable resources and maintain clear communication through delivery.”",
+      "backgroundImage": "/images/stock/port-night.jpg"
+    }
+  },
+
+  "companyInfo": {
+    "_comment": "The 'Corporate information' section on the About page. The registration table itself (RC, TIN, address...) comes from company.json.",
+    "eyebrow": "Corporate information",
+    "title": "Registered, documented and ready to onboard.",
+    "text": "Procurement and vendor teams can find our registration details here. We are happy to provide supporting documents on request.",
+    "listHeading": "Talk to us about",
+    "list": [
+      "Vendor registration",
+      "Service provider onboarding",
+      "Project enquiries",
+      "Strategic engagements"
+    ],
+    "tableLabels": {
+      "name": "Registered name",
+      "legalStatus": "Legal status",
+      "rcNumber": "RC number",
+      "incorporated": "Year of incorporation",
+      "tin": "TIN",
+      "address": "Registered address"
+    }
+  }
+}

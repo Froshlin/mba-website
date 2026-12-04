@@ -1,0 +1,86 @@
+{
+  "_comment": "PARTNERS. 'homeBand' = the dark 'Partners' section on the Home page. 'page' = the Partners page (/partners). The lists at the bottom are used by both.",
+  "homeBand": {
+    "eyebrow": "Partners",
+    "title": "Good delivery depends on good partners.",
+    "text": "We work with manufacturers, stockists, marine operators, haulage operators and contractors. If you supply what our clients need, we would like to hear from you.",
+    "backgroundImage": "/images/stock/port-aerial.jpg",
+    "primaryButton": {
+      "label": "Become a Partner",
+      "href": "/partners"
+    },
+    "secondaryButton": {
+      "label": "Vendor Registration",
+      "href": "/contact"
+    }
+  },
+  "page": {
+    "seoTitle": "Partners",
+    "seoDescription": "Partner with M.B.A. Concept Limited as a manufacturer, stockist, marine operator, haulage operator, contractor or creative studio.",
+    "banner": {
+      "eyebrow": "Partners",
+      "title": "Partner with us to serve industry better.",
+      "text": "We bring together suppliers, operators, contractors and professionals to deliver what our clients need.",
+      "image": "/images/stock/port-aerial.jpg"
+    },
+    "typesEyebrow": "Who we work with",
+    "typesTitle": "The partners behind our delivery.",
+    "promisesEyebrow": "Working together",
+    "promisesTitle": "What our partners can expect.",
+    "promisesImage": "/images/stock/construction.jpg",
+    "promisesImageAlt": "Workers on a construction site in safety gear",
+    "alsoHandleHeading": "We also handle",
+    "buttonLabel": "Register as a Partner",
+    "cta": {
+      "title": "Ready to work together?",
+      "text": "Send us your company details and what you supply. We will be in touch."
+    }
+  },
+  "_comment_partnerTypes": "The partner cards. 'icon' must be one of: flame, bolt, anchor, factory, crane, building, hanger, briefcase, truck, shield, badge, layers, target, users, box.",
+  "partnerTypes": [
+    {
+      "icon": "factory",
+      "title": "Manufacturers & OEMs",
+      "text": "Original equipment makers supplying mechanical, electrical and instrumentation products."
+    },
+    {
+      "icon": "box",
+      "title": "Distributors & stockists",
+      "text": "Suppliers of spares, consumables, chemicals, lubricants and PPE."
+    },
+    {
+      "icon": "anchor",
+      "title": "Marine operators",
+      "text": "Owners and operators of crew boats, supply vessels, PSVs, tugs and barges."
+    },
+    {
+      "icon": "crane",
+      "title": "Technical contractors",
+      "text": "Specialists in engineering, maintenance, integrity and tank cleaning."
+    },
+    {
+      "icon": "truck",
+      "title": "Haulage operators",
+      "text": "Tanker and truck operators for petroleum products and equipment deliveries."
+    },
+    {
+      "icon": "hanger",
+      "title": "Creative & apparel studios",
+      "text": "Garment producers, printers and designers for uniforms, merchandise and branding."
+    }
+  ],
+  "_comment_promises": "The list with red ticks under 'What our partners can expect'.",
+  "promises": [
+    "Clear scopes and specifications before work is placed",
+    "Prompt, honest communication throughout delivery",
+    "Professional close-out on every engagement",
+    "Repeat work across our service lines when it goes well"
+  ],
+  "_comment_alsoHandle": "Shown under 'We also handle', separated by dots.",
+  "alsoHandle": [
+    "Vendor registration",
+    "Service provider onboarding",
+    "Project enquiries",
+    "Strategic engagements"
+  ]
+}

@@ -8,35 +8,37 @@ import PageBanner from "@/components/PageBanner";
 import Reveal from "@/components/Reveal";
 import Sectors from "@/components/Sectors";
 import WhyUs from "@/components/WhyUs";
+import about from "@/content/about.json";
+
+
+const page = about.aboutPage;
 
 export const metadata: Metadata = {
-  title: "About Us",
-  description:
-    "Who M.B.A. Concept Limited is, how we work, and our corporate registration details.",
+  title: page.seoTitle,
+  description: page.seoDescription,
 };
 
 export default function AboutPage() {
   return (
     <>
       <PageBanner
-        eyebrow="About us"
-        title="A diversified Nigerian business focused on coordinated delivery."
-        text="Engineering and construction, procurement and supply, installation and maintenance, petroleum products and haulage, marine services, and HSE, branding and fashion under one roof."
-        image="/images/stock/refinery-dusk.jpg"
-        crumbs={[{ label: "About Us" }]}
+        eyebrow={page.banner.eyebrow}
+        title={page.banner.title}
+        text={page.banner.text}
+        image={page.banner.image}
+        crumbs={[{ label: page.seoTitle }]}
       />
 
       <About />
 
-      {/* Mission-style statement over a wide photo */}
+      {/* Large quote over a wide photo */}
       <section className="relative isolate overflow-hidden py-24 text-white sm:py-32">
-        <Image src="/images/stock/port-night.jpg" alt="" fill sizes="100vw" className="-z-20 object-cover" />
+        <Image src={page.quote.backgroundImage} alt="" fill sizes="100vw" className="-z-20 object-cover" />
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-navy-950/80" />
         <Reveal className="container-page max-w-4xl text-center">
-          <span className="eyebrow text-brand-red-light">Our approach</span>
+          <span className="eyebrow text-brand-red-light">{page.quote.eyebrow}</span>
           <p className="mt-6 font-display text-2xl leading-snug font-semibold text-balance sm:text-4xl">
-            “Understand the brief, clarify the scope, coordinate suitable
-            resources and maintain clear communication through delivery.”
+            {page.quote.text}
           </p>
         </Reveal>
       </section>

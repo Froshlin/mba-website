@@ -1,4 +1,4 @@
-import { processSteps } from "@/data/site";
+import howWeWork from "@/content/how-we-work.json";
 import Reveal from "./Reveal";
 
 /*
@@ -12,8 +12,8 @@ export default function Process() {
     <section id="process" className="py-20 sm:py-28 lg:py-32">
       <div className="container-page">
         <Reveal className="mx-auto max-w-2xl text-center">
-          <span className="eyebrow">How we work</span>
-          <h2 className="section-title mt-5">A simple process, handled properly from start to close-out.</h2>
+          <span className="eyebrow">{howWeWork.eyebrow}</span>
+          <h2 className="section-title mt-5">{howWeWork.title}</h2>
         </Reveal>
 
         <div className="relative mt-16 lg:mt-20">
@@ -21,7 +21,7 @@ export default function Process() {
           <div aria-hidden="true" className="absolute top-12 right-[12.5%] left-[12.5%] hidden h-px bg-linear-to-r from-navy-100 via-brand-red/40 to-navy-100 lg:block" />
 
           <ol className="relative grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
-            {processSteps.map((step, index) => (
+            {howWeWork.steps.map((step, index) => (
               <li key={step.title} className="group text-left lg:text-center">
                 <Reveal delay={index * 120}>
                   {/* The circle: a dashed ring that slowly spins, with the number inside */}

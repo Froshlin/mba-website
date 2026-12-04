@@ -4,7 +4,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { company, navLinks } from "@/data/site";
+import navigation from "@/content/navigation.json";
+import { company, navLinks } from "@/lib/content";
 import { Icon } from "./icons";
 
 export default function Header() {
@@ -134,7 +135,7 @@ export default function Header() {
                             onClick={closeAll}
                             className="flex items-center justify-between bg-navy-900 px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-brand-red"
                           >
-                            View all services
+                            {navigation.dropdownFooterLink}
                             <Icon name="arrowRight" className="size-4" />
                           </Link>
                         </div>
@@ -155,10 +156,10 @@ export default function Header() {
           <div className="hidden items-center gap-3 lg:flex">
             <a href={company.profilePdf} download className="btn btn-outline-dark hidden px-4 py-3 xl:inline-flex">
               <Icon name="download" className="size-4" />
-              Company Profile
+              {navigation.profileButton}
             </a>
             <Link href="/contact" onClick={closeAll} className="btn btn-primary py-3">
-              Get a Quote
+              {navigation.quoteButton}
             </Link>
           </div>
 
@@ -267,11 +268,11 @@ export default function Header() {
 
           <div className="space-y-3 border-t border-navy-100 p-5">
             <Link href="/contact" onClick={closeAll} className="btn btn-primary w-full">
-              Get a Quote
+              {navigation.quoteButton}
             </Link>
             <a href={company.profilePdf} download className="btn btn-outline-dark w-full">
               <Icon name="download" className="size-4" />
-              Company Profile (PDF)
+              {navigation.profileButtonMobile}
             </a>
             <a href={company.phoneLink} className="flex items-center justify-center gap-2 pt-2 text-sm font-semibold">
               <Icon name="phone" className="size-4 text-brand-red" />

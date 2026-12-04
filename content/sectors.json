@@ -1,0 +1,40 @@
+{
+  "_comment": "INDUSTRIES WE SUPPORT. The navy 'Who we support' section on the Home and About pages, and the sector chips on each service page. 'icon' must be one of these names: flame, bolt, anchor, factory, crane, building, hanger, briefcase, truck, shield, badge, layers, target, users, box, check, chat, phone, mail, mapPin. If you rename a sector, also update the same name in the 'sectors' lists in services.json.",
+  "eyebrow": "Who we support",
+  "title": "A flexible portfolio for many operating environments.",
+  "text": "Our service mix is built to be useful wherever operations, projects and people meet, from offshore to the office floor.",
+  "sectors": [
+    {
+      "name": "Oil & Gas",
+      "icon": "flame"
+    },
+    {
+      "name": "Energy & Power",
+      "icon": "bolt"
+    },
+    {
+      "name": "Marine & Offshore",
+      "icon": "anchor"
+    },
+    {
+      "name": "Industrial & Manufacturing",
+      "icon": "factory"
+    },
+    {
+      "name": "Construction & Infrastructure",
+      "icon": "crane"
+    },
+    {
+      "name": "Corporate & Commercial",
+      "icon": "building"
+    },
+    {
+      "name": "Fashion & Retail",
+      "icon": "hanger"
+    },
+    {
+      "name": "Professional Services",
+      "icon": "briefcase"
+    }
+  ]
+}

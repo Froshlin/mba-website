@@ -1,7 +1,8 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { company, services } from "@/data/site";
+import contact from "@/content/contact.json";
+import { company, services } from "@/lib/content";
 import { Icon } from "./icons";
 import Select from "./Select";
 
@@ -15,6 +16,9 @@ import Select from "./Select";
   with a call to a form service (e.g. Formspree, Resend) or a Next.js
   Server Action.
 */
+// Labels and placeholders: content/contact.json -> form
+const form = contact.form;
+
 export default function ContactForm() {
   const [sent, setSent] = useState(false);
 
@@ -49,58 +53,51 @@ export default function ContactForm() {
   return (
     <form onSubmit={handleSubmit} className="grid gap-5 sm:grid-cols-2">
       <label className={labelClass}>
-        Full name <span className="text-brand-red">*</span>
-        <input name="name" required autoComplete="name" className={fieldClass} placeholder="Your name" />
+        {form.nameLabel} <span className="text-brand-red">*</span>
+        <input name="name" required autoComplete="name" className={fieldClass} placeholder={form.namePlaceholder} />
       </label>
 
       <label className={labelClass}>
-        Company
-        <input name="company" autoComplete="organization" className={fieldClass} placeholder="Company name" />
+        {form.companyLabel}
+        <input name="company" autoComplete="organization" className={fieldClass} placeholder={form.companyPlaceholder} />
       </label>
 
       <label className={labelClass}>
-        Email <span className="text-brand-red">*</span>
-        <input name="email" type="email" required autoComplete="email" className={fieldClass} placeholder="you@company.com" />
+        {form.emailLabel} <span className="text-brand-red">*</span>
+        <input name="email" type="email" required autoComplete="email" className={fieldClass} placeholder={form.emailPlaceholder} />
       </label>
 
       <label className={labelClass}>
-        Phone
-        <input name="phone" type="tel" autoComplete="tel" className={fieldClass} placeholder="080..." />
+        {form.phoneLabel}
+        <input name="phone" type="tel" autoComplete="tel" className={fieldClass} placeholder={form.phonePlaceholder} />
       </label>
 
       <div className="sm:col-span-2">
         <Select
           name="service"
-          label="What do you need help with?"
-          options={[
-            ...services.map((service) => service.title),
-            "Vendor registration / onboarding",
-            "Partnership enquiry",
-            "Something else",
-          ]}
+          label={form.serviceLabel}
+          options={[...services.map((service) => service.title), ...form.extraOptions]}
         />
       </div>
 
       <label className={`${labelClass} sm:col-span-2`}>
-        Your requirement <span className="text-brand-red">*</span>
+        {form.messageLabel} <span className="text-brand-red">*</span>
         <textarea
           name="message"
           required
           rows={5}
           className={`${fieldClass} resize-y`}
-          placeholder="Tell us what you need, quantities, location and timelines."
+          placeholder={form.messagePlaceholder}
         />
       </label>
 
       <div className="flex flex-col gap-4 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
         <button type="submit" className="btn btn-primary">
-          Send Enquiry
+          {form.submitLabel}
           <Icon name="arrowRight" className="size-4" />
         </button>
         <p className="text-sm text-navy-900/55" aria-live="polite">
-          {sent
-            ? "Your email app should now be open. Just hit send."
-            : "Fields marked * are required."}
+          {sent ? form.sentNote : form.requiredNote}
         </p>
       </div>
     </form>

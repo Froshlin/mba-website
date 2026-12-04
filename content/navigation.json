@@ -1,0 +1,20 @@
+{
+  "_comment": "TOP MENU (and the 'Company' column in the footer). Each link has a 'label' (the words shown) and an 'href' (the page it opens). Links are shown in this order. The menu has limited room on laptops, so keep labels short.",
+
+  "_comment_links": "The link with \"dropdown\": \"services\" gets the Services dropdown. Its list is built automatically from services.json, so you never edit the dropdown here.",
+  "links": [
+    { "label": "Home", "href": "/" },
+    { "label": "About Us", "href": "/about" },
+    { "label": "Services", "href": "/services", "dropdown": "services" },
+    { "label": "HSE & Quality", "href": "/hse-quality" },
+    { "label": "Portfolio", "href": "/portfolio" },
+    { "label": "Partners", "href": "/partners" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+
+  "_comment_buttons": "The two buttons on the right of the menu. 'profileButton' downloads the company profile PDF (set in company.json). 'profileButtonMobile' is the same button inside the phone menu.",
+  "profileButton": "Company Profile",
+  "profileButtonMobile": "Company Profile (PDF)",
+  "quoteButton": "Get a Quote",
+  "dropdownFooterLink": "View all services"
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "COMPANY DETAILS. Used all over the site: header, footer, contact page, registration table, phone buttons. Change a detail once here and it updates everywhere it is used.",
+
+  "name": "M.B.A. Concept Limited",
+  "shortName": "M.B.A Concept",
+  "tagline": "Integrated solutions. Practical delivery.",
+
+  "_comment_registration": "Shown in the 'Corporate information' table on the About page. NOTE: the RC number is also typed in hero.json (eyebrow) and about.json (facts). Update those too if it changes.",
+  "rcNumber": "8860589",
+  "tin": "33561685-0001",
+  "legalStatus": "Private Company Limited by Shares",
+  "incorporated": "2025",
+
+  "_comment_contact": "phoneDisplay is what people read. phoneLink is what the phone dials: keep the 'tel:+234...' format with no spaces. whatsappLink uses the same number without the '+'.",
+  "address": "71 Agege Motor Road, Mushin, Lagos State, Nigeria",
+  "phoneDisplay": "0806 525 7324",
+  "phoneLink": "tel:+2348065257324",
+  "whatsappLink": "https://wa.me/2348065257324",
+  "email": "mbaconcept6@gmail.com",
+
+  "_comment_map": "mapLink opens Google Maps in a new tab. mapEmbed is the map shown on the Contact page. To change them, replace the address part of each link (use + instead of spaces).",
+  "mapLink": "https://www.google.com/maps/search/?api=1&query=71+Agege+Motor+Road+Mushin+Lagos",
+  "mapEmbed": "https://www.google.com/maps?q=71+Agege+Motor+Road,+Mushin,+Lagos&output=embed",
+
+  "_comment_profile": "The downloadable company profile. The file lives in public/downloads/. To replace it, put the new PDF in that folder and update the path. profileInfo is the small grey text under 'Company Profile' on service pages.",
+  "profilePdf": "/downloads/mba-concept-company-profile.pdf",
+  "profileInfo": "PDF · 8 pages",
+
+  "_comment_copyright": "The year shown in the footer: '© 2026 M.B.A. Concept Limited'. Update it each January.",
+  "copyrightYear": 2026,
+
+  "_comment_seo": "How the site appears on Google and when the link is shared on WhatsApp, LinkedIn and so on. 'title' is the browser tab title on the home page.",
+  "seo": {
+    "title": "M.B.A. Concept Limited | Engineering, Supply & Marine Services in Lagos",
+    "description": "M.B.A. Concept Limited is a Lagos-based company providing engineering and construction, global procurement and supply, installation and maintenance, petroleum products and haulage, marine services, and HSE, branding and fashion.",
+    "keywords": [
+      "M.B.A. Concept Limited",
+      "engineering and construction Lagos",
+      "procurement and supply Nigeria",
+      "petroleum products haulage",
+      "trucking Nigeria",
+      "marine services Lagos",
+      "installation and maintenance",
+      "HSE and PPE supply",
+      "corporate uniforms"
+    ],
+    "shareDescription": "Integrated solutions. Practical delivery."
+  }
+}

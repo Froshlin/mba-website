@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { getService } from "@/data/site";
+import portfolio from "@/content/portfolio.json";
+import { getService } from "@/lib/content";
 import { Icon } from "./icons";
 
 type Props = {
@@ -40,7 +41,7 @@ export default function PortfolioCard({ title, service, image, text }: Props) {
           <div className="overflow-hidden">
             <p className="pt-3 text-sm leading-relaxed text-white/80">{text}</p>
             <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold">
-              View service
+              {portfolio.page.cardLinkLabel}
               <Icon name="arrowUpRight" className="size-4 text-brand-red-light" />
             </span>
           </div>

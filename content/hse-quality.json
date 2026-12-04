@@ -1,0 +1,82 @@
+{
+  "_comment": "HSE & QUALITY. 'section' + 'hse' + 'quality' = the two-card section on the Home, About and HSE & Quality pages. 'page' = the rest of the HSE & Quality page (/hse-quality). These are written as commitments: check them against your real HSE and quality policies, and add certifications once you hold them.",
+  "section": {
+    "eyebrow": "HSE & Quality",
+    "title": "Safe work and the right standard, every time.",
+    "linkLabel": "Our HSE & Quality commitment"
+  },
+  "hse": {
+    "_comment": "The navy card.",
+    "title": "Health, Safety & Environment",
+    "intro": "Everyone who works with us should go home safe, and the places we work in should be left as we found them or better.",
+    "points": [
+      {
+        "title": "Safety before schedule",
+        "text": "Hazards are identified and controls agreed before work starts. No job is worth an injury."
+      },
+      {
+        "title": "Right PPE, right briefing",
+        "text": "People we deploy are equipped and briefed for the site, and follow the client’s site rules and permit-to-work systems."
+      },
+      {
+        "title": "Care for the environment",
+        "text": "Waste, chemicals and tank residues are handled, stored and disposed of responsibly, in line with applicable regulations."
+      },
+      {
+        "title": "Report and learn",
+        "text": "Near misses and incidents are reported openly and followed up, so the same thing does not happen twice."
+      }
+    ]
+  },
+  "quality": {
+    "_comment": "The white card.",
+    "title": "Quality",
+    "intro": "What we deliver should match what was agreed: the right specification, checked before it reaches you.",
+    "points": [
+      {
+        "title": "Specification first",
+        "text": "Every request starts with a clear specification, so what is quoted is what the job actually needs."
+      },
+      {
+        "title": "Known sources",
+        "text": "We source from established manufacturers and stockists, with certificates and data sheets supplied where the job requires them."
+      },
+      {
+        "title": "Checked before handover",
+        "text": "Products and completed work are checked against the agreed scope before they are delivered or signed off."
+      },
+      {
+        "title": "Feedback that counts",
+        "text": "Client feedback is reviewed after each job and used to improve how we deliver the next one."
+      }
+    ]
+  },
+  "page": {
+    "seoTitle": "HSE & Quality",
+    "seoDescription": "How M.B.A. Concept Limited approaches health, safety, the environment and quality on every job.",
+    "banner": {
+      "eyebrow": "HSE & Quality",
+      "title": "Safety and quality are part of the job, not extras.",
+      "text": "How we protect people, respect the environment and make sure what we deliver meets the agreed standard.",
+      "image": "/images/stock/construction.jpg"
+    },
+    "intro": {
+      "_comment": "The photo-and-text section under the banner.",
+      "eyebrow": "Our position",
+      "title": "No job is worth an injury.",
+      "text": "We work in oil and gas, marine, industrial and construction environments where the risks are real. Health, safety, the environment and quality are planned into every scope from the first conversation, and they apply to our own people, our partners and everyone on site.",
+      "image": "/images/stock/welding.jpg",
+      "imageAlt": "Worker in protective gear welding steel",
+      "principles": [
+        "Every job is planned with safety in mind",
+        "Client site rules and permits are always followed",
+        "Work is checked against the agreed scope before handover",
+        "Anyone can stop work they believe is unsafe"
+      ]
+    },
+    "cta": {
+      "title": "Have an HSE or quality requirement?",
+      "text": "Share your site rules, standards or vendor requirements and we will work to them."
+    }
+  }
+}

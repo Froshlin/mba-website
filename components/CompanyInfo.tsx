@@ -1,15 +1,17 @@
-import { company, engagementTypes } from "@/data/site";
+import about from "@/content/about.json";
+import { company } from "@/lib/content";
 import { Icon } from "./icons";
 import Reveal from "./Reveal";
 
-// The rows of the registration table, in display order
+// Words: content/about.json -> companyInfo. The values in the table come from content/company.json
+const info = about.companyInfo;
 const details = [
-  { label: "Registered name", value: company.name.toUpperCase() },
-  { label: "Legal status", value: company.legalStatus },
-  { label: "RC number", value: company.rcNumber },
-  { label: "Year of incorporation", value: company.incorporated },
-  { label: "TIN", value: company.tin },
-  { label: "Registered address", value: company.address },
+  { label: info.tableLabels.name, value: company.name.toUpperCase() },
+  { label: info.tableLabels.legalStatus, value: company.legalStatus },
+  { label: info.tableLabels.rcNumber, value: company.rcNumber },
+  { label: info.tableLabels.incorporated, value: company.incorporated },
+  { label: info.tableLabels.tin, value: company.tin },
+  { label: info.tableLabels.address, value: company.address },
 ];
 
 export default function CompanyInfo() {
@@ -18,20 +20,15 @@ export default function CompanyInfo() {
       <div className="container-page grid gap-12 lg:grid-cols-12 lg:gap-16">
         {/* Left: intro */}
         <Reveal className="lg:col-span-5">
-          <span className="eyebrow">Corporate information</span>
-          <h2 className="section-title mt-5">
-            Registered, documented and ready to onboard.
-          </h2>
-          <p className="mt-5 leading-relaxed text-navy-900/70">
-            Procurement and vendor teams can find our registration details
-            here. We are happy to provide supporting documents on request.
-          </p>
+          <span className="eyebrow">{info.eyebrow}</span>
+          <h2 className="section-title mt-5">{info.title}</h2>
+          <p className="mt-5 leading-relaxed text-navy-900/70">{info.text}</p>
 
           <h3 className="mt-10 text-xs font-semibold tracking-[0.18em] text-navy-900/50 uppercase">
-            Talk to us about
+            {info.listHeading}
           </h3>
           <ul className="mt-4 space-y-3">
-            {engagementTypes.map((type) => (
+            {info.list.map((type) => (
               <li key={type} className="flex items-center gap-3 font-medium">
                 <Icon name="check" className="size-5 text-brand-red" />
                 {type}

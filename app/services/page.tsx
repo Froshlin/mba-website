@@ -2,22 +2,25 @@ import type { Metadata } from "next";
 import CtaBand from "@/components/CtaBand";
 import PageBanner from "@/components/PageBanner";
 import ServiceRows from "@/components/ServiceRows";
+import servicesFile from "@/content/services.json";
+
+
+const page = servicesFile.servicesPage;
 
 export const metadata: Metadata = {
-  title: "Services",
-  description:
-    "Engineering and construction, global procurement and supply, installation and maintenance, petroleum products and haulage, marine services, and HSE, branding and fashion.",
+  title: page.seoTitle,
+  description: page.seoDescription,
 };
 
 export default function ServicesPage() {
   return (
     <>
       <PageBanner
-        eyebrow="Our services"
-        title="Practical support from engineering to marine."
-        text="Six service lines, one team coordinating them. Choose a service to see what it covers."
-        image="/images/stock/process-plant.jpg"
-        crumbs={[{ label: "Services" }]}
+        eyebrow={page.banner.eyebrow}
+        title={page.banner.title}
+        text={page.banner.text}
+        image={page.banner.image}
+        crumbs={[{ label: page.seoTitle }]}
       />
       <ServiceRows />
       <CtaBand />

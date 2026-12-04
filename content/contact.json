@@ -1,0 +1,56 @@
+{
+  "_comment": "CONTACT. 'page' = the Contact page banner. 'panel' = the navy box with phone, WhatsApp, email and address (those details come from company.json). 'form' = the enquiry form. The map address is set in company.json (mapEmbed).",
+
+  "page": {
+    "seoTitle": "Contact Us",
+    "seoDescription": "Request a quote, register as a vendor or ask a question. Call, WhatsApp, email or visit us in Mushin, Lagos.",
+    "banner": {
+      "eyebrow": "Contact",
+      "title": "Let’s talk about your requirement.",
+      "text": "Quotes, vendor registration, partnerships or a quick question: we are easy to reach.",
+      "image": "/images/stock/refinery-dusk.jpg"
+    }
+  },
+
+  "panel": {
+    "eyebrow": "Get in touch",
+    "title": "Let’s build a productive partnership.",
+    "text": "Share your requirement and we will come back with clear next steps, a proposal or a quotation.",
+    "_comment_labels": "Small grey labels above each contact detail. whatsappText is shown instead of the number.",
+    "callLabel": "Call us",
+    "whatsappLabel": "WhatsApp",
+    "whatsappText": "Chat with us",
+    "emailLabel": "Email",
+    "visitLabel": "Visit"
+  },
+
+  "form": {
+    "_comment": "The enquiry form. When someone presses Send, their email app opens with the message ready to send to the email in company.json.",
+    "title": "Send us your requirement",
+    "text": "Vendor registration, project enquiries or a quick quote: tell us what you need.",
+
+    "nameLabel": "Full name",
+    "namePlaceholder": "Your name",
+    "companyLabel": "Company",
+    "companyPlaceholder": "Company name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@company.com",
+    "phoneLabel": "Phone",
+    "phonePlaceholder": "080...",
+
+    "_comment_dropdown": "The dropdown lists every service title from services.json first, then the extra options below.",
+    "serviceLabel": "What do you need help with?",
+    "extraOptions": [
+      "Vendor registration / onboarding",
+      "Partnership enquiry",
+      "Something else"
+    ],
+
+    "messageLabel": "Your requirement",
+    "messagePlaceholder": "Tell us what you need, quantities, location and timelines.",
+
+    "submitLabel": "Send Enquiry",
+    "requiredNote": "Fields marked * are required.",
+    "sentNote": "Your email app should now be open. Just hit send."
+  }
+}

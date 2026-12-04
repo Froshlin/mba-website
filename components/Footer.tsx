@@ -1,13 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { company, navLinks, services } from "@/data/site";
+import footer from "@/content/footer.json";
+import { company, navLinks, services } from "@/lib/content";
 import { Icon } from "./icons";
 
-// Update this each year. (It is written out by hand because pages are
-// pre-rendered at build time, so a live date could go stale.)
-const COPYRIGHT_YEAR = 2026;
-
+// Words: content/footer.json. Links: navigation.json and services.json.
+// Contact details and the copyright year: company.json
 
 export default function Footer() {
   return (
@@ -21,22 +20,21 @@ export default function Footer() {
           <Link href="/" aria-label={`${company.name} home`} className="inline-block">
             <Image src="/images/logo-mark-white.png" alt={company.name} width={600} height={171} className="h-10 w-auto" />
             <span className="mt-3 block text-xs font-semibold tracking-[0.25em] text-white uppercase">
-              Concept Limited
+              {footer.subtitle}
             </span>
           </Link>
           <p className="mt-6 max-w-sm text-sm leading-relaxed">
-            Engineering, procurement, maintenance, petroleum haulage, marine
-            services, HSE and branding for businesses across Nigeria.
+            {footer.description}
           </p>
           <a href={company.profilePdf} download className="btn btn-outline-light mt-7 px-5 py-3">
             <Icon name="download" className="size-4" />
-            Download Company Profile
+            {footer.profileButton}
           </a>
         </div>
 
         {/* Page links */}
         <div className="lg:col-span-2">
-          <h3 className="text-sm font-semibold text-white">Company</h3>
+          <h3 className="text-sm font-semibold text-white">{footer.companyHeading}</h3>
           <ul className="mt-5 space-y-3 text-sm">
             {navLinks.map((link) => (
               <li key={link.href}>
@@ -48,7 +46,7 @@ export default function Footer() {
 
         {/* Services links */}
         <div className="lg:col-span-3">
-          <h3 className="text-sm font-semibold text-white">Services</h3>
+          <h3 className="text-sm font-semibold text-white">{footer.servicesHeading}</h3>
           <ul className="mt-5 space-y-3 text-sm">
             {services.map((service) => (
               <li key={service.slug}>
@@ -60,7 +58,7 @@ export default function Footer() {
 
         {/* Contact */}
         <div className="lg:col-span-3">
-          <h3 className="text-sm font-semibold text-white">Contact</h3>
+          <h3 className="text-sm font-semibold text-white">{footer.contactHeading}</h3>
           <ul className="mt-5 space-y-4 text-sm">
             <li>
               <a href={company.mapLink} target="_blank" rel="noopener noreferrer" className="flex gap-3 transition-colors hover:text-white">
@@ -83,7 +81,7 @@ export default function Footer() {
             <li>
               <a href={company.whatsappLink} target="_blank" rel="noopener noreferrer" className="flex gap-3 transition-colors hover:text-white">
                 <Icon name="chat" className="mt-0.5 size-4 shrink-0 text-brand-red-light" />
-                Chat on WhatsApp
+                {footer.whatsappText}
               </a>
             </li>
           </ul>
@@ -94,10 +92,10 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="container-page flex flex-col gap-3 py-6 text-xs sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {COPYRIGHT_YEAR} {company.name}. RC {company.rcNumber}. All rights reserved.
+            © {company.copyrightYear} {company.name}. RC {company.rcNumber}. {footer.rightsText}
           </p>
           <a href="#main" className="group inline-flex items-center gap-2 self-start transition-colors hover:text-white sm:self-auto">
-            Back to top
+            {footer.backToTop}
             <span className="grid size-7 place-items-center rounded-full border border-white/20 transition-colors group-hover:border-brand-red group-hover:bg-brand-red">
               <Icon name="arrowRight" className="size-3.5 -rotate-90" />
             </span>

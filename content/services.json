@@ -1,0 +1,182 @@
+{
+  "_comment": "SERVICES. Add, remove or reorder services in the 'services' list at the bottom: the home cards, Services page, menu dropdown, footer, contact form dropdown, portfolio filters and each service's own page all update automatically. To add a service, copy one whole { ... } block, paste it after the last one (with a comma between blocks) and give it a new unique slug.",
+  "homeSection": {
+    "_comment": "The 'Our Services' cards on the Home page.",
+    "eyebrow": "What we do",
+    "title": "Our Services",
+    "viewAllLabel": "View all services",
+    "cardLinkLabel": "Learn more"
+  },
+  "servicesPage": {
+    "_comment": "The Services page (/services): banner at the top, then a large row for each service.",
+    "seoTitle": "Services",
+    "seoDescription": "Engineering and construction, global procurement and supply, installation and maintenance, petroleum products and haulage, marine services, and HSE, branding and fashion.",
+    "banner": {
+      "eyebrow": "Our services",
+      "title": "Practical support from engineering to marine.",
+      "text": "Six service lines, one team coordinating them. Choose a service to see what it covers.",
+      "image": "/images/stock/process-plant.jpg"
+    },
+    "eyebrow": "What we do",
+    "title": "Our Services",
+    "text": "From sourcing a flange to hauling fuel or kitting out a team, each request is scoped, coordinated and delivered by the same people.",
+    "rowLinkLabel": "Explore this service"
+  },
+  "servicePageLabels": {
+    "_comment": "Headings and boxes that appear on EVERY individual service page (e.g. /services/marine-services).",
+    "eyebrowPrefix": "Service",
+    "overviewHeading": "Overview",
+    "coversHeading": "What this covers",
+    "sectorsHeading": "Sectors we support with this service",
+    "sidebarHeading": "All services",
+    "contactCard": {
+      "title": "Need this service?",
+      "text": "Tell us your requirement and we will respond with next steps.",
+      "buttonLabel": "Request a Quote"
+    },
+    "profileCardTitle": "Company Profile"
+  },
+  "services": [
+    {
+      "_comment": "HOW A SERVICE WORKS (same for every service below). slug = the end of the web address (/services/<slug>): lowercase-with-dashes, must be unique, and portfolio.json uses it, so change with care. number = the big number on the card. title = full name. shortTitle = shorter name for small spaces (portfolio tags, breadcrumbs). summary = 1-2 sentences on the cards. intro = longer paragraph on the service's own page. image = card and page photo; imageAlt = a short description of that photo for screen readers. banner = wide photo at the top of the service page. items = the bullet points of what is covered. sectors = industries for this service; each must match a 'name' in sectors.json exactly.",
+      "slug": "engineering-construction",
+      "number": "01",
+      "title": "Engineering & Construction",
+      "shortTitle": "Engineering & Construction",
+      "summary": "Engineering input and project coordination for industrial, energy and construction work, onshore and offshore.",
+      "intro": "We support projects from design input through to delivery on site: engineering support, project management and coordination, construction and site support, and drilling engineering support for oil and gas operations.",
+      "image": "/images/stock/engineering-design.jpg",
+      "imageAlt": "Engineer working on technical drawings at a desk",
+      "banner": "/images/stock/construction.jpg",
+      "items": [
+        "Design and engineering support",
+        "Project management and coordination",
+        "Construction and site support",
+        "Drilling engineering support"
+      ],
+      "sectors": [
+        "Oil & Gas",
+        "Construction & Infrastructure",
+        "Energy & Power",
+        "Industrial & Manufacturing"
+      ]
+    },
+    {
+      "slug": "global-procurement-supply",
+      "number": "02",
+      "title": "Global Procurement & Supply",
+      "shortTitle": "Procurement & Supply",
+      "summary": "Sourcing and supply coordination for industrial, energy and project requirements: the right specification, delivered when the job needs it.",
+      "intro": "We source and coordinate the supply of equipment, consumables and products for industrial, energy and project requirements. Every request starts with the specification, so what arrives on site is what the job actually needs.",
+      "image": "/images/procurement.jpg",
+      "imageAlt": "Warehouse stocked with pipes, flanges, valves and industrial pumps",
+      "banner": "/images/stock/warehouse.jpg",
+      "items": [
+        "Mechanical equipment, spares and fittings",
+        "Electrical and instrumentation products",
+        "Laboratory products, chemicals and lubricants",
+        "Consumables for site and plant operations"
+      ],
+      "sectors": [
+        "Oil & Gas",
+        "Energy & Power",
+        "Industrial & Manufacturing",
+        "Construction & Infrastructure"
+      ]
+    },
+    {
+      "slug": "installation-maintenance",
+      "number": "03",
+      "title": "Installation & Maintenance",
+      "shortTitle": "Installation & Maintenance",
+      "summary": "Installation, maintenance and integrity support that keeps equipment and assets working safely.",
+      "intro": "We support the installation of equipment and the ongoing care of operating assets, from routine maintenance and integrity management to automated tank cleaning and residue recovery.",
+      "image": "/images/stock/electrician.jpg",
+      "imageAlt": "Technician in a hard hat working on an electrical panel",
+      "banner": "/images/stock/process-plant.jpg",
+      "items": [
+        "Equipment installation support",
+        "Maintenance and integrity management",
+        "Automated tank cleaning and recovery",
+        "Tank residue removal and recovery support"
+      ],
+      "sectors": [
+        "Oil & Gas",
+        "Energy & Power",
+        "Industrial & Manufacturing",
+        "Marine & Offshore"
+      ]
+    },
+    {
+      "slug": "petroleum-products-haulage",
+      "number": "04",
+      "title": "Petroleum Products & Haulage",
+      "shortTitle": "Petroleum & Haulage",
+      "summary": "Petroleum products supply backed by trucking and haulage that moves bulk products to depots, sites and facilities.",
+      "intro": "Petroleum products and haulage is one of our major service lines. We supply petroleum products and related requirements, and handle the trucking and haulage that moves them in bulk to depots, sites and facilities, safely and on schedule.",
+      "image": "/images/stock/tanker-fleet.jpg",
+      "imageAlt": "Row of stainless steel tanker trucks parked at a depot",
+      "banner": "/images/stock/refinery-dusk.jpg",
+      "items": [
+        "Petroleum products supply",
+        "Trucking of bulk petroleum products",
+        "Haulage to depots, sites and facilities",
+        "Lubricants and related products",
+        "Delivery scheduling and coordination"
+      ],
+      "sectors": [
+        "Oil & Gas",
+        "Energy & Power",
+        "Industrial & Manufacturing",
+        "Construction & Infrastructure"
+      ]
+    },
+    {
+      "slug": "marine-services",
+      "number": "05",
+      "title": "Marine Services",
+      "shortTitle": "Marine Services",
+      "summary": "Vessel support for offshore and coastal operations, from crew boats and supply vessels to tugs and barges.",
+      "intro": "We support offshore and coastal operations with the vessels they depend on, coordinating crew boats, supply vessels, platform supply vessels (PSVs), tugs and barges.",
+      "image": "/images/offshore.jpg",
+      "imageAlt": "Offshore supply vessel beside an oil platform at sea",
+      "banner": "/images/stock/offshore-platform.jpg",
+      "items": [
+        "Crew boats",
+        "Supply vessels and PSVs",
+        "Tugs and barge support",
+        "Marine logistics coordination"
+      ],
+      "sectors": [
+        "Marine & Offshore",
+        "Oil & Gas",
+        "Energy & Power"
+      ]
+    },
+    {
+      "slug": "hse-branding-fashion",
+      "number": "06",
+      "title": "HSE, Branding & Fashion",
+      "shortTitle": "HSE, Branding & Fashion",
+      "summary": "Safety support and PPE alongside corporate wear, uniforms and brand identity, so teams work safely and look professional.",
+      "intro": "We help teams work safely and present themselves well: safety and environmental engineering support and PPE, together with corporate wear, uniforms, brand identity, merchandise and graphic design.",
+      "image": "/images/fashion.jpg",
+      "imageAlt": "Designer measuring fabric beside corporate shirts and a tailored garment",
+      "banner": "/images/stock/site-team.jpg",
+      "items": [
+        "Safety and environmental engineering support",
+        "PPE, workwear and safety items",
+        "Corporate wear, uniforms and customised apparel",
+        "Fashion design concepts and apparel services",
+        "Brand identity and brand presentation",
+        "Promotional merchandise and graphic design"
+      ],
+      "sectors": [
+        "Oil & Gas",
+        "Construction & Infrastructure",
+        "Corporate & Commercial",
+        "Fashion & Retail"
+      ]
+    }
+  ]
+}

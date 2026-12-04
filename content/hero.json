@@ -1,0 +1,45 @@
+{
+  "_comment": "HOME PAGE: THE BIG TOP SECTION (the 'hero'), the first thing visitors see. Also holds the scrolling strip of words just below it.",
+
+  "_comment_image": "Background photo. Pictures live in the 'public' folder, so '/images/stock/hero-offshore.jpg' means public/images/stock/hero-offshore.jpg. To change it, put your photo in public/images/ and write its path here. Use a wide, landscape photo (at least 1920px wide).",
+  "backgroundImage": "/images/stock/hero-offshore.jpg",
+
+  "_comment_text": "eyebrow = small grey line above the heading. titleLine1 is white, titleLine2 is red. text = the paragraph under the heading.",
+  "eyebrow": "Lagos, Nigeria · RC 8860589",
+  "titleLine1": "Integrated solutions.",
+  "titleLine2": "Practical delivery.",
+  "text": "Engineering, procurement, maintenance, petroleum products and trucking, marine services and HSE for industrial, energy and commercial clients, coordinated by one responsive team.",
+
+  "_comment_buttons": "label = words on the button, href = page it opens.",
+  "primaryButton": { "label": "Start an Enquiry", "href": "/contact" },
+  "secondaryButton": { "label": "Explore Our Services", "href": "/services" },
+
+  "_comment_serviceList": "The short list with red diamonds under the buttons.",
+  "serviceList": [
+    "Engineering & Construction",
+    "Procurement & Supply",
+    "Installation & Maintenance",
+    "Petroleum Haulage & Trucking",
+    "Marine Services",
+    "HSE & Branding"
+  ],
+
+  "_comment_badge": "The spinning circle on the right. Keep the text short, about 40 characters, so it fits around the circle once. End it with ' • ' so the start and end join neatly.",
+  "spinningBadgeText": "INTEGRATED SOLUTIONS • PRACTICAL DELIVERY • ",
+
+  "_comment_strip": "The navy strip of words that scrolls sideways under the hero. Hovering over it pauses it.",
+  "scrollingStrip": [
+    "Engineering & Construction",
+    "Procurement & Supply",
+    "Installation & Maintenance",
+    "Petroleum Haulage & Trucking",
+    "Marine Services",
+    "HSE & Branding",
+    "Oil & Gas",
+    "Energy & Power",
+    "Marine & Offshore",
+    "Industrial & Manufacturing",
+    "Construction & Infrastructure",
+    "Corporate & Commercial"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "HOME PAGE: 'MAJOR SERVICE' SPOTLIGHT. The dark section with the tanker photo, straight after 'Our Services'. It features one service and links to that service's page.",
+
+  "_comment_service": "The slug of the featured service in services.json. To feature a different service, put its slug here and update the text below.",
+  "serviceSlug": "petroleum-products-haulage",
+
+  "_comment_image": "Background photo (path in the public folder). A wide photo works best.",
+  "backgroundImage": "/images/stock/tanker-fleet.jpg",
+
+  "_comment_text": "'highlight' must be a word that appears exactly in 'title'. It is shown in red.",
+  "eyebrow": "Major service",
+  "title": "Petroleum products, trucked to where you need them.",
+  "highlight": "trucked",
+  "text": "Petroleum products supply backed by trucking and haulage that moves bulk products to depots, sites and facilities.",
+
+  "_comment_points": "The ticked points, shown two per row.",
+  "points": [
+    "Bulk trucking of petroleum products",
+    "Haulage to depots, sites and facilities",
+    "Delivery scheduled around your operations",
+    "HSE applied to every load"
+  ],
+
+  "_comment_buttons": "primaryButtonLabel opens the featured service's page. secondaryButton can go anywhere.",
+  "primaryButtonLabel": "Explore this service",
+  "secondaryButton": { "label": "Request a delivery quote", "href": "/contact" }
+}

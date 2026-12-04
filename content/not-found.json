@@ -1,0 +1,7 @@
+{
+  "_comment": "THE '404' PAGE, shown when someone opens a web address that does not exist on the site.",
+  "title": "This page could not be found.",
+  "text": "The link may be broken or the page may have moved.",
+  "homeButton": "Back to Home",
+  "contactButton": "Contact Us"
+}

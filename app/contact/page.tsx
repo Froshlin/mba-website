@@ -2,22 +2,25 @@ import type { Metadata } from "next";
 import Contact from "@/components/Contact";
 import PageBanner from "@/components/PageBanner";
 import Reveal from "@/components/Reveal";
-import { company } from "@/data/site";
+import contact from "@/content/contact.json";
+import { company } from "@/lib/content";
+
+const page = contact.page;
 
 export const metadata: Metadata = {
-  title: "Contact Us",
-  description: "Request a quote, register as a vendor or ask a question. Call, WhatsApp, email or visit us in Mushin, Lagos.",
+  title: page.seoTitle,
+  description: page.seoDescription,
 };
 
 export default function ContactPage() {
   return (
     <>
       <PageBanner
-        eyebrow="Contact"
-        title="Let’s talk about your requirement."
-        text="Quotes, vendor registration, partnerships or a quick question: we are easy to reach."
-        image="/images/stock/refinery-dusk.jpg"
-        crumbs={[{ label: "Contact" }]}
+        eyebrow={page.banner.eyebrow}
+        title={page.banner.title}
+        text={page.banner.text}
+        image={page.banner.image}
+        crumbs={[{ label: page.banner.eyebrow }]}
       />
 
       <Contact />
@@ -32,7 +35,7 @@ export default function ContactPage() {
                 title={`Map showing ${company.address}`}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                className="block h-80 w-full grayscale-[0.4] sm:h-[420px]"
+                className="block h-80 w-full grayscale-[0.4] sm:h-105"
               />
             </div>
           </Reveal>

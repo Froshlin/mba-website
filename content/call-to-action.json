@@ -1,0 +1,7 @@
+{
+  "_comment": "THE RED 'LET'S TALK' BOX near the bottom of most pages. This is the default text. Some pages use their own title and text instead: see 'cta' in portfolio.json, partners.json and hse-quality.json. The phone button uses the number in company.json.",
+  "title": "Have a requirement? Let’s talk about it.",
+  "text": "Send us the details and we will come back with clear next steps, a proposal or a quotation.",
+  "buttonLabel": "Get a Quote",
+  "buttonHref": "/contact"
+}

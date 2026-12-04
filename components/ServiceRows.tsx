@@ -1,23 +1,25 @@
 import Image from "next/image";
 import Link from "next/link";
-import { services } from "@/data/site";
+import servicesFile from "@/content/services.json";
+import { services } from "@/lib/content";
 import { Icon } from "./icons";
 import Reveal from "./Reveal";
 
 // Services page: every service group as a large alternating row
 export default function ServiceRows() {
+  const page = servicesFile.servicesPage;
+
   return (
     <section className="bg-navy-50 py-20 sm:py-28 lg:py-32">
       <div className="container-page">
         {/* Section heading */}
         <Reveal className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
-            <span className="eyebrow">What we do</span>
-            <h2 className="section-title mt-5">Our Services</h2>
+            <span className="eyebrow">{page.eyebrow}</span>
+            <h2 className="section-title mt-5">{page.title}</h2>
           </div>
           <p className="max-w-md text-navy-900/70 lg:text-right">
-            From sourcing a flange to hauling fuel or kitting out a team, each
-            request is scoped, coordinated and delivered by the same people.
+            {page.text}
           </p>
         </Reveal>
 
@@ -73,7 +75,7 @@ export default function ServiceRows() {
                       href={`/services/${service.slug}`}
                       className="mt-10 inline-flex items-center gap-2 self-start text-sm font-semibold text-navy-900 transition-colors hover:text-brand-red lg:mt-auto lg:pt-10"
                     >
-                      Explore this service
+                      {page.rowLinkLabel}
                       <Icon name="arrowRight" className="size-4 transition-transform group-hover:translate-x-1" />
                     </Link>
                   </div>

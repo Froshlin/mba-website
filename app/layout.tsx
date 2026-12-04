@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Archivo, Inter } from "next/font/google";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
+import company from "@/content/company.json";
 import "./globals.css";
 
 // Headings: Archivo has a sturdy, industrial feel that suits the brand.
@@ -18,24 +19,16 @@ const bodyFont = Inter({
 
 export const metadata: Metadata = {
   // Each page sets its own `title`; the template adds the company name after it.
+  // Words come from content/company.json -> seo
   title: {
-    default: "M.B.A. Concept Limited | Engineering, Supply & Marine Services in Lagos",
-    template: "%s | M.B.A. Concept Limited",
+    default: company.seo.title,
+    template: `%s | ${company.name}`,
   },
-  description:
-    "M.B.A. Concept Limited is a Lagos-based company providing engineering and construction, global procurement and supply, installation and maintenance, petroleum products and haulage, marine services, and HSE, branding and fashion.",
-  keywords: [
-    "M.B.A. Concept Limited",
-    "industrial procurement Nigeria",
-    "marine support Lagos",
-    "oil and gas supply",
-    "manpower sourcing",
-    "tank cleaning",
-    "corporate uniforms",
-  ],
+  description: company.seo.description,
+  keywords: company.seo.keywords,
   openGraph: {
-    title: "M.B.A. Concept Limited",
-    description: "Integrated solutions. Practical delivery.",
+    title: company.name,
+    description: company.seo.shareDescription,
     type: "website",
     locale: "en_NG",
   },
@@ -47,12 +40,6 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    /*
-      suppressHydrationWarning: some browser extensions (password managers,
-      translators, dev tools) add attributes to <html>/<body> before React loads,
-      e.g. `location="localhost"`. Without this, React logs a hydration
-      mismatch error for something our code never did.
-    */
     <html lang="en" data-scroll-behavior="smooth" className={`${headingFont.variable} ${bodyFont.variable}`} suppressHydrationWarning>
       <body suppressHydrationWarning>
         {/* Lets keyboard users jump past the menu */}

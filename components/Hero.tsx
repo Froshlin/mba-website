@@ -1,16 +1,17 @@
 import Image from "next/image";
 import Link from "next/link";
-import { company, serviceAreas } from "@/data/site";
+import hero from "@/content/hero.json";
 import { Icon } from "./icons";
 import SpinningBadge from "./SpinningBadge";
 
+// Home page top section. All words and the photo come from content/hero.json
 export default function Hero() {
   return (
     <section className="relative isolate flex min-h-150 items-center overflow-hidden bg-navy-950 text-white lg:min-h-[calc(100svh-7.5rem)]">
       {/* ---------- Background photo with a slow zoom ---------- */}
       <div className="absolute inset-0 -z-20 overflow-hidden">
         <Image
-          src="/images/stock/hero-offshore.jpg"
+          src={hero.backgroundImage}
           alt=""
           fill
           preload
@@ -38,34 +39,30 @@ export default function Hero() {
           {/* Each line has a growing `animation-delay` so they rise one after another */}
           <p className="flex animate-rise items-center gap-3 text-xs font-semibold tracking-[0.2em] text-white/75 uppercase">
             <span className="h-px w-8 bg-brand-red-light" />
-            Lagos, Nigeria · RC {company.rcNumber}
+            {hero.eyebrow}
           </p>
 
           <h1 className="mt-6 font-display text-[2.7rem] leading-[1.02] font-bold tracking-tight sm:text-6xl lg:text-7xl">
-            <span className="block animate-rise [animation-delay:120ms]">Integrated solutions.</span>
-            <span className="block animate-rise text-brand-red-light [animation-delay:240ms]">
-              Practical delivery.
-            </span>
+            <span className="block animate-rise [animation-delay:120ms]">{hero.titleLine1}</span>
+            <span className="block animate-rise text-brand-red-light [animation-delay:240ms]">{hero.titleLine2}</span>
           </h1>
 
           <p className="mt-7 max-w-xl animate-rise text-base leading-relaxed text-white/80 [animation-delay:360ms] sm:text-lg">
-            Engineering, procurement, maintenance, petroleum haulage, marine
-            services and HSE for industrial, energy and commercial clients,
-            coordinated by one responsive team.
+            {hero.text}
           </p>
 
           <div className="mt-10 flex animate-rise flex-col gap-3 [animation-delay:480ms] sm:flex-row">
-            <Link href="/contact" className="btn btn-primary">
-              Start an Enquiry
+            <Link href={hero.primaryButton.href} className="btn btn-primary">
+              {hero.primaryButton.label}
               <Icon name="arrowRight" className="size-4" />
             </Link>
-            <Link href="/services" className="btn btn-outline-light">
-              Explore Our Services
+            <Link href={hero.secondaryButton.href} className="btn btn-outline-light">
+              {hero.secondaryButton.label}
             </Link>
           </div>
 
           <ul className="mt-12 flex animate-rise flex-wrap gap-x-5 gap-y-2 border-t border-white/15 pt-6 text-sm text-white/70 [animation-delay:600ms]">
-            {serviceAreas.map((area) => (
+            {hero.serviceList.map((area) => (
               <li key={area} className="flex items-center gap-2">
                 <span className="size-1.5 rotate-45 bg-brand-red-light" />
                 {area}
@@ -76,7 +73,7 @@ export default function Hero() {
 
         {/* ---------- Spinning circle (tablet and up) ---------- */}
         <div className="hidden animate-rise [animation-delay:700ms] sm:block">
-          <SpinningBadge href="#about" />
+          <SpinningBadge href="#about" text={hero.spinningBadgeText} />
         </div>
       </div>
     </section>

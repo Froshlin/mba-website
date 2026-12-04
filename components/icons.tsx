@@ -80,13 +80,20 @@ const paths = {
 
 export type IconName = keyof typeof paths;
 
+/*
+  `name` is a plain string so icon names can come straight from the JSON
+  files in content/. If the name is misspelled, nothing is drawn (instead of
+  the page crashing). Available names: the keys of `paths` above.
+*/
 export function Icon({
   name,
   className = "size-5",
 }: {
-  name: IconName;
+  name: IconName | (string & {});
   className?: string;
 }) {
+  if (!(name in paths)) return null;
+
   return (
     <svg
       viewBox="0 0 24 24"
@@ -98,7 +105,7 @@ export function Icon({
       className={className}
       aria-hidden="true"
     >
-      {paths[name]}
+      {paths[name as IconName]}
     </svg>
   );
 }

@@ -1,0 +1,23 @@
+{
+  "_comment": "HOW WE WORK (HIDDEN). This section is not shown on the website right now. The text is kept here so it can be switched back on later (a developer adds <Process /> to a page). The numbers 01, 02... are added automatically.",
+  "eyebrow": "How we work",
+  "title": "A simple process, handled properly from start to close-out.",
+  "steps": [
+    {
+      "title": "Understand",
+      "text": "We start with the requirement and clarify specifications, quantities and timelines before anything moves."
+    },
+    {
+      "title": "Coordinate",
+      "text": "We line up the right products, personnel or service resources for the scope."
+    },
+    {
+      "title": "Propose",
+      "text": "You receive a clear proposal or quotation to review and agree before work begins."
+    },
+    {
+      "title": "Deliver",
+      "text": "We execute against the agreed scope, keep you updated, and close out professionally."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "_comment": "WHY M.B.A CONCEPT. The section with a photo on one side and four reasons on the other. Shown on the Home and About pages.",
+  "eyebrow": "Why M.B.A Concept",
+  "title": "Built to make getting things done simpler.",
+  "text": "Our approach is straightforward: understand the brief, clarify the scope, coordinate suitable resources and keep you informed all the way through delivery.",
+  "_comment_image": "The photo on the left, plus a short description of it (imageAlt) for screen readers. 'floatingCard' is the navy box over the corner of the photo.",
+  "image": "/images/stock/site-team.jpg",
+  "imageAlt": "Engineers in hard hats reviewing a construction site",
+  "floatingCard": "One brief. One team. One point of contact.",
+  "_comment_reasons": "The reasons, shown two per row. 'icon' must be one of: briefcase, shield, badge, users, layers, target, check, chat, truck, box, flame, bolt, anchor, factory, crane, building, hanger.",
+  "reasons": [
+    {
+      "icon": "briefcase",
+      "title": "Our Partners",
+      "text": "Manufacturers, stockists, operators and specialists we bring together to deliver each requirement."
+    },
+    {
+      "icon": "shield",
+      "title": "HSE",
+      "text": "Health, safety and the environment are planned into every job from the start, not added at the end."
+    },
+    {
+      "icon": "badge",
+      "title": "Quality",
+      "text": "Products and services are checked against the agreed specification before they reach you."
+    },
+    {
+      "icon": "users",
+      "title": "Coordinated Resources",
+      "text": "Engineering, supply, maintenance, petroleum, marine and branding through one point of contact."
+    }
+  ]
+}

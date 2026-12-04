@@ -1,7 +1,8 @@
-import { sectors } from "@/data/site";
+import sectorsFile from "@/content/sectors.json";
 import { Icon } from "./icons";
 import Reveal from "./Reveal";
 
+// "Who we support" industries grid. Words and icons: content/sectors.json
 export default function Sectors() {
   return (
     <section id="sectors" className="relative overflow-hidden bg-navy-900 py-20 text-white sm:py-28 lg:py-32">
@@ -14,20 +15,15 @@ export default function Sectors() {
 
       <div className="container-page relative">
         <Reveal className="max-w-2xl">
-          <span className="eyebrow text-brand-red-light">Who we support</span>
-          <h2 className="section-title mt-5">
-            A flexible portfolio for many operating environments.
-          </h2>
-          <p className="mt-5 text-white/65">
-            Our service mix is built to be useful wherever operations,
-            projects and people meet, from offshore to the office floor.
-          </p>
+          <span className="eyebrow text-brand-red-light">{sectorsFile.eyebrow}</span>
+          <h2 className="section-title mt-5">{sectorsFile.title}</h2>
+          <p className="mt-5 text-white/65">{sectorsFile.text}</p>
         </Reveal>
 
         {/* Grid of sectors. Thin lines between cells come from the 1px gap showing the background colour. */}
         <Reveal delay={100}>
           <ul className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-sm bg-white/10 min-[420px]:grid-cols-2 lg:grid-cols-4">
-            {sectors.map((sector) => (
+            {sectorsFile.sectors.map((sector) => (
               <li
                 key={sector.name}
                 className="group flex items-center gap-4 bg-navy-900 p-6 transition-colors duration-300 hover:bg-navy-800 sm:flex-col sm:items-start sm:gap-10 sm:p-8"

@@ -1,0 +1,16 @@
+{
+  "_comment": "FOOTER (bottom of every page). The 'Company' links come from navigation.json, the 'Services' links from services.json, and the contact details and copyright year from company.json.",
+
+  "subtitle": "Concept Limited",
+  "description": "Engineering, procurement, maintenance, petroleum haulage, marine services, HSE and branding for businesses across Nigeria.",
+  "profileButton": "Download Company Profile",
+
+  "_comment_headings": "The headings above each column of links.",
+  "companyHeading": "Company",
+  "servicesHeading": "Services",
+  "contactHeading": "Contact",
+
+  "whatsappText": "Chat on WhatsApp",
+  "rightsText": "All rights reserved.",
+  "backToTop": "Back to top"
+}
